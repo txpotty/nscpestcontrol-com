@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://nscpestcontrol.com/sitemap.xml
